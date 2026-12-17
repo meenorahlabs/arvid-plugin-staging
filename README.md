@@ -3,9 +3,9 @@
 Arvid Staging is Arvid's own test version. This plugin is for Arvid Staging only. To use your Arvid meetings in
 Claude, install the Arvid plugin from `meenorahlabs/arvid-plugin` (steps at arvid.help/plugin).
 
-This plugin lets Claude search and read the meetings Arvid Staging has recorded on your Mac. It only reads, on your own
-computer, and needs Arvid Staging in Applications. Claude sends what it reads to Anthropic, as with any file you show
-it; Arvid Staging itself sends nothing.
+This plugin lets Claude search and read the meetings Arvid Staging has recorded on your Mac, and save short notes in
+them when you ask. It works only on your own computer and needs Arvid Staging in Applications. Claude sends what it
+reads to Anthropic, as with any file you show it; Arvid Staging itself sends nothing.
 
 ## The Claude app (Cowork)
 

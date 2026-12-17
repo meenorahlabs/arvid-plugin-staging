@@ -8,7 +8,7 @@
     {
       "name": "arvid-staging",
       "source": "./apps/capture/plugin",
-      "description": "Arvid's own test version. Search and read your Arvid Staging meetings on this computer."
+      "description": "Arvid's own test version. Search and read your Arvid Staging meetings on this computer, and save short notes in them."
     }
   ]
 }

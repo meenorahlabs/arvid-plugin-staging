@@ -1,8 +1,8 @@
 {
   "name": "arvid-staging",
   "displayName": "Arvid Staging",
-  "version": "1.1.0",
-  "description": "Arvid's own test version: search and read your Arvid Staging meetings on this computer. For Arvid Staging only; for Arvid, install the Arvid plugin.",
+  "version": "1.2.0",
+  "description": "Arvid's own test version: search and read your Arvid Staging meetings on this computer, and save short notes in them. For Arvid Staging only; for Arvid, install the Arvid plugin.",
   "author": {
     "name": "Arvid"
   },
