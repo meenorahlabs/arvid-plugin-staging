@@ -23,3 +23,10 @@ itself: download it again for a new version.
     claude plugin install arvid-staging@arvid-staging
 
 On Windows, use Claude Code: in Arvid Staging's Settings, press «Copy for Claude Code» and run the line it copies.
+
+## After updating Arvid Staging
+
+Quit Claude completely (⌘Q on a Mac, or quit it from Claude's icon in the system tray on Windows) and open it
+again, so it starts Arvid Staging's tools from the new version. A new chat alone is not enough.
+
+In Claude Code, end the session and start `claude` again.

@@ -122,7 +122,8 @@ Ignore the `.thumbnails` folder: it holds smaller copies of the pictures that Ar
   person asks about a meeting from after `index_updated`, or when the tools are missing or answer `no_index`. Do not list
   a folder on every question.
 - `index_older` means Arvid's index is from an older Arvid: open Arvid once so it updates the index. `index_newer` means
-  Arvid was updated after this session started: start a new session.
+  Arvid was updated after this app started Arvid's tools: ask the person to quit the app completely (not just this
+  chat) and open it again.
 - When no Arvid tool answers, the meetings are in `~/Documents/Arvid/events/` on a Mac, and in the Documents folder under
   `Arvid\events\` on Windows. If the folder is not there, ask the person where it is.
 
